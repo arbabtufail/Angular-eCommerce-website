@@ -42,7 +42,9 @@ export class CartComponent implements OnInit {
   }
 
   // eslint-disable-next-line @typescript-eslint/no-empty-function
-  checkout() {}
+  checkout() {
+    this.router.navigate(['checkout']);
+  }
   goBack() {
     this.location.back();
   }
